@@ -510,6 +510,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ### Server Managers
 
+- [Casama MCP Server](https://github.com/casama-ai/casama/tree/main/packages/mcp) - Apache-2.0 MCP server (`@casama/mcp`) connecting Claude, ChatGPT, and other MCP clients to Casama AI teammates running in isolated Linux sandboxes with approval checkpoints and gallery search.
 - [mcp-get](https://github.com/michaellatman/mcp-get) - CLI tool for installing and managing MCP servers. Simplifies server installation and configuration for Claude Desktop.
   - Supports NPM-based servers
   - Automatic configuration generation
